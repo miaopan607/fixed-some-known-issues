@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GitHub 修复了一些已知问题
 // @namespace    http://tampermonkey.net/
-// @version      1.1
+// @version      1.2
 // @description  把 GitHub 网站上显示的提交消息全部替换成“修复了一些已知问题” 
 // @author       miaopan607
 // @match        https://github.com/*
@@ -157,7 +157,8 @@
 			}
 			
 			/* 隐藏烦人的“显示详情”按钮 (...) */
-			button[data-testid="commit-row-show-description-button"] {
+			button[data-testid="commit-row-show-description-button"],
+			button[data-testid="latest-commit-details-toggle"] {
 				display: none !important;
 			}
 		`;
