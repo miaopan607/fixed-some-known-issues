@@ -7,6 +7,7 @@
 // @match        https://github.com/*
 // @icon         https://github.githubassets.com/favicons/favicon.svg
 // @homepageURL  https://github.com/miaopan607/fixed-some-known-issues
+// @license      MIT
 // @grant        none
 // ==/UserScript==
 
